@@ -173,7 +173,7 @@ h1, h2, h3, h4, h5, h6 {
 .btn-whatsapp {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
   padding: 0.85rem 1.75rem;
-  background: var(--color-whatsapp);
+  background: var(--color-rose);
   color: white;
   font-size: 0.8125rem;
   font-weight: 600;
@@ -183,13 +183,13 @@ h1, h2, h3, h4, h5, h6 {
   cursor: pointer;
   position: relative;
   overflow: hidden;
-  box-shadow: 0 8px 22px -6px rgba(37, 211, 102, 0.35);
+  box-shadow: 0 8px 22px -6px rgba(236, 65, 128, 0.35);
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
 }
 .btn-whatsapp:hover {
-  background: var(--color-whatsapp-deep);
+  background: var(--color-rose-deep);
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px -8px rgba(37, 211, 102, 0.45);
+  box-shadow: 0 14px 30px -8px rgba(236, 65, 128, 0.45);
 }
 
 .btn-primary {
