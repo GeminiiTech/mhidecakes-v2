@@ -11,6 +11,8 @@ export default function Contact() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    const msg = `Hi! I'm ${form.name} (${form.email}).\n\n${form.message}`;
+    window.open(whatsappUrl(msg), '_blank', 'noopener,noreferrer');
     setSubmitted(true);
   };
 
@@ -117,8 +119,9 @@ export default function Contact() {
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-5">
                   <div>
-                    <label className="text-[11px] font-semibold text-muted uppercase tracking-[0.18em] mb-2 block">Name</label>
+                    <label htmlFor="contact-name" className="text-[11px] font-semibold text-muted uppercase tracking-[0.18em] mb-2 block">Name</label>
                     <input
+                      id="contact-name"
                       type="text"
                       value={form.name}
                       onChange={(e) => setForm({ ...form, name: e.target.value })}
@@ -128,8 +131,9 @@ export default function Contact() {
                     />
                   </div>
                   <div>
-                    <label className="text-[11px] font-semibold text-muted uppercase tracking-[0.18em] mb-2 block">Email</label>
+                    <label htmlFor="contact-email" className="text-[11px] font-semibold text-muted uppercase tracking-[0.18em] mb-2 block">Email</label>
                     <input
+                      id="contact-email"
                       type="email"
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
@@ -139,8 +143,9 @@ export default function Contact() {
                     />
                   </div>
                   <div>
-                    <label className="text-[11px] font-semibold text-muted uppercase tracking-[0.18em] mb-2 block">Message</label>
+                    <label htmlFor="contact-message" className="text-[11px] font-semibold text-muted uppercase tracking-[0.18em] mb-2 block">Message</label>
                     <textarea
+                      id="contact-message"
                       value={form.message}
                       onChange={(e) => setForm({ ...form, message: e.target.value })}
                       className="input-field resize-none"

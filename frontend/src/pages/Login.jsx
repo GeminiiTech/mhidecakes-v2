@@ -23,7 +23,7 @@ export default function Login() {
         <div className="w-full max-w-sm">
           <div className="text-center mb-8">
             <p className="font-display text-2xl font-bold text-ink mb-1">
-              Mhide<span className="text-rose">Cakes</span>
+              <span className="text-rose">Mhide</span>Cakes
             </p>
             <h1 className="text-3xl font-display font-bold text-ink mb-2 mt-6">Admin Login</h1>
             <p className="text-sm text-muted">Sign in to manage your store</p>

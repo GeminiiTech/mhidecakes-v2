@@ -42,7 +42,7 @@ export default function HeroSection() {
             <h1 className="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-medium leading-[1.02] text-ink mb-6 tracking-[-0.02em]">
               Freshly baked
               <br />
-              cakes <em className="text-rose-gradient anim-shimmer not-italic font-medium" style={{ fontStyle: 'italic' }}>made with love.</em>
+              cakes <em className="text-rose-gradient anim-shimmer font-medium">made with love.</em>
             </h1>
 
             <p className="text-base text-muted leading-relaxed mb-10 max-w-md">
